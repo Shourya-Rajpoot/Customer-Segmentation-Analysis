@@ -77,10 +77,24 @@ The analysis identified the following customer segments:
 - Highly engaged customers can be retained through reward programs.
 - Customer segmentation helps improve marketing efficiency and customer retention.
 
+## How To Run
+
+- git clone https://github.com/Shourya-Rajpoot/Customer-Segmentation-Analysis.git
+- cd Customer-Segmentation-Analysis
+- pip install pandas numpy scikit-learn matplotlib
+- jupyter notebook Customer_Segmentation.ipynb
+
 ## Project Outcome
 
 This project demonstrates the practical application of Machine Learning for customer analytics and customer segmentation using K-Means Clustering.
 
+## Limitations
+
+- Small, sample dataset (200 customers, one mall context); segments may not generalise.
+- Only 2 clustering features; behaviour/recency data would sharpen segments.
+- No feature scaling in the original run (see Method).
+
 ## Author
 
-**Shourya Rajpoot**
+- Shourya Rajpoot — B.Tech CSE (AI & ML), JUIT Waknaghat
+- LinkedIn: https://www.linkedin.com/in/shourya-rajpoot-80881630b/
